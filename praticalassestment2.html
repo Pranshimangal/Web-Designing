@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Information Webpage</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f4f8;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border: 3px solid #24496d;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px gray;
+        }
+
+        h2 {
+            background-color: #12345a;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .subtitle {
+            color: gray;
+            font-size: 13px;
+            margin: 12px 5px;
+        }
+
+        .faculty-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .faculty-card {
+            background-color: #f5faff;
+            border: 2px solid #d1e0eb;
+            border-radius: 10px;
+            width: 190px;
+            padding: 15px 8px;
+            text-align: center;
+            box-shadow: 0 2px 5px gray;
+            transition: 0.3s;
+        }
+
+        .initials {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            background-color: #d6b29b;
+            border: 2px solid #527b9c;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 25px;
+            font-weight: bold;
+            color: #12345a;
+            margin: 0 auto 12px;
+        }
+
+        .faculty-card h3 {
+            font-size: 14px;
+            color: #183b5b;
+            margin: 10px 0;
+        }
+
+        .faculty-card p {
+            font-size: 12px;
+            margin: 7px;
+        }  
+
+ .faculty-card small {
+    display: block;
+    font-size: 12px;
+    color: gray;
+    margin-top: 10px;
+
+ }
+
+
+
+        
+
+        button {
+            background-color: #1680c5;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 6px;
+            margin-top: 12px;
+            cursor: pointer;
+        }
+
+        .faculty-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px gray;
+        }
+
+        button:hover {
+            background-color: #12345a;
+        }
+
+        @media (max-width: 600px) {
+            .faculty-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .faculty-card {
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Our Faculty Members</h2>
+
+        <p class="subtitle">
+            Meet our experienced faculty team.
+        </p>
+
+        <div class="faculty-container">
+
+            <div class="faculty-card">
+                <div class="initials">SS</div>
+                <h3>Miss Shreya Sahani</h3>
+                <p>Assistant Professor</p>
+                <p>CSE</p>
+                <small>Miss shreya Sahani@college.edu</small>
+                <button>Know More</button>
+            </div>
+
+            <div class="faculty-card">
+                <div class="initials">AM</div>
+                <h3>Dr. Amit Kumar</h3>
+                <p>Professor</p>
+                <p>CSE</p>
+                <small>Dr.Amit Kumar@college.edu</small>
+                <button>Know More</button>
+            </div>
+
+            <div class="faculty-card">
+                <div class="initials">NG</div>
+                <h3>Dr. Neha Gupta</h3>
+                <p>Associate Professor</p>
+                <p>IT</p>
+                <small>Dr.Neha Gupta@college.edu</small>
+                <button>Know More</button>
+            </div>
+
+            <div class="faculty-card">
+                <div class="initials">RV</div>
+                <h3>Dr. Rajesh Verma</h3>
+                <p>Assistant Professor</p>
+                <p>ECE</p>
+                <small>Dr.Rajesh Verma@college.edu</small>
+                <button>Know More</button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <footer>
+    <p>
+        <strong>Name:</strong> Pranshi Mangal
+        <br>
+        <strong>Admission No.:</strong> 2026B01011065
+    </p>
+</footer>
+
+
+
+</html>
